@@ -1,0 +1,60 @@
+import { Button } from "@/components/ui/button";
+import { MessageCircle } from "lucide-react";
+
+const Hero = () => {
+  return (
+    <section id="inicio" className="min-h-screen flex items-center justify-center relative overflow-hidden pt-20">
+      <div className="absolute inset-0 bg-gradient-multi opacity-10"></div>
+      
+      <div className="container mx-auto px-4 relative z-10">
+        <div className="max-w-4xl mx-auto text-center">
+          <div className="mb-8 animate-fade-in">
+            <img 
+              src="/logo.png" 
+              alt="Logo Gráfica Jaconé" 
+              className="h-48 md:h-64 w-auto mx-auto mb-8"
+            />
+          </div>
+          
+          <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 bg-gradient-multi bg-clip-text text-transparent animate-fade-in">
+            Gráfica Jaconé
+          </h1>
+          
+          <h2 className="text-xl md:text-2xl lg:text-3xl text-foreground/90 mb-8 animate-fade-in font-light">
+            Transformando ideias em experiências visuais marcantes
+          </h2>
+          
+          <p className="text-lg md:text-xl text-muted-foreground mb-10 max-w-2xl mx-auto animate-fade-in">
+            Há mais de 10 anos oferecendo soluções criativas e inovadoras em comunicação visual com excelência, qualidade e compromisso.
+          </p>
+          
+          <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in">
+            <Button
+              size="lg"
+              className="bg-primary/10 text-primary border-2 border-primary/60 hover:bg-primary hover:text-primary-foreground hover:border-primary transition-all"
+              onClick={() => {
+                const element = document.getElementById("contato");
+                element?.scrollIntoView({ behavior: "smooth" });
+              }}
+            >
+              Fale conosco
+            </Button>
+            
+            <Button
+              size="lg"
+              className="bg-cyan/10 text-cyan border-2 border-cyan/60 hover:bg-cyan hover:text-accent-foreground hover:border-cyan transition-all"
+              onClick={() => {
+                const element = document.getElementById("servicos");
+                element?.scrollIntoView({ behavior: "smooth" });
+              }}
+            >
+              Nossos serviços
+            </Button>
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default Hero;
