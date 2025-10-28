@@ -13,7 +13,7 @@ const Contact = () => {
             Contato
           </h2>
           
-          <div className="grid md:grid-cols-2 gap-8">
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6 md:gap-8">
             <div className="space-y-6">
               <Card className="p-6 bg-card/50 backdrop-blur-sm border-primary/20">
                 <MapPin className="h-8 w-8 text-cyan mb-3" />
@@ -60,11 +60,11 @@ const Contact = () => {
           </div>
           
           <div className="mt-12 text-center">
-            <h3 className="text-2xl font-bold mb-6">Redes sociais</h3>
-            <div className="flex justify-center gap-4">
+            <h3 className="text-xl md:text-2xl font-bold mb-6">Redes sociais</h3>
+            <div className="flex flex-col sm:flex-row justify-center gap-4">
               <Button
                 size="lg"
-                className="bg-pink/10 text-pink border-2 border-pink/60 hover:bg-pink hover:text-foreground hover:border-pink transition-all"
+                className="bg-pink/10 text-pink border-2 border-pink/60 hover:bg-pink hover:text-foreground hover:border-pink transition-all w-full sm:w-auto"
                 onClick={() => window.open("https://instagram.com/graficajacone", "_blank")}
               >
                 <Instagram className="h-5 w-5 mr-2" />
@@ -73,7 +73,7 @@ const Contact = () => {
               
               <Button
                 size="lg"
-                className="bg-cyan/10 text-cyan border-2 border-cyan/60 hover:bg-cyan hover:text-accent-foreground hover:border-cyan transition-all"
+                className="bg-cyan/10 text-cyan border-2 border-cyan/60 hover:bg-cyan hover:text-accent-foreground hover:border-cyan transition-all w-full sm:w-auto"
                 onClick={() => window.open("https://facebook.com/graficajacone", "_blank")}
               >
                 <Facebook className="h-5 w-5 mr-2" />

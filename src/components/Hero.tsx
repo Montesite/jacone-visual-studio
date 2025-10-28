@@ -3,12 +3,12 @@ import { MessageCircle } from "lucide-react";
 import heroLogo from "@/assets/hero-logo.png";
 import heroBackground from "@/assets/hero-background.jpg";
 const Hero = () => {
-  return <section id="inicio" className="min-h-screen flex items-center justify-center relative overflow-hidden pt-20">
+  return <section id="inicio" className="min-h-screen flex items-center justify-center relative overflow-hidden pt-16 md:pt-20 px-4">
       <div className="absolute inset-0 bg-cover bg-center" style={{ backgroundImage: `url(${heroBackground})` }}></div>
       <div className="absolute inset-0 bg-background/80 backdrop-blur-sm"></div>
       <div className="absolute inset-0 bg-gradient-multi opacity-10"></div>
       
-      <div className="container mx-auto px-4 relative z-10">
+      <div className="container mx-auto relative z-10">
         <div className="max-w-4xl mx-auto text-center">
           <div className="mb-8 animate-fade-in flex justify-center">
             <div className="relative inline-block">

@@ -12,8 +12,8 @@ const About = () => {
             Sobre nós
           </h2>
           
-          <div className="grid md:grid-cols-3 gap-8 mb-16">
-            <Card className="p-8 bg-card/50 backdrop-blur-sm border-primary/20 hover:border-primary/50 transition-all">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-8 mb-16">
+            <Card className="p-6 md:p-8 bg-card/50 backdrop-blur-sm border-primary/20 hover:border-primary/50 transition-all">
               <Eye className="h-12 w-12 text-cyan mb-4" />
               <h3 className="text-2xl font-bold mb-4 text-cyan">Visão</h3>
               <p className="text-muted-foreground leading-relaxed">
@@ -21,7 +21,7 @@ const About = () => {
               </p>
             </Card>
             
-            <Card className="p-8 bg-card/50 backdrop-blur-sm border-secondary/20 hover:border-secondary/50 transition-all">
+            <Card className="p-6 md:p-8 bg-card/50 backdrop-blur-sm border-secondary/20 hover:border-secondary/50 transition-all">
               <Target className="h-12 w-12 text-pink mb-4" />
               <h3 className="text-2xl font-bold mb-4 text-pink">Missão</h3>
               <p className="text-muted-foreground leading-relaxed">
@@ -29,7 +29,7 @@ const About = () => {
               </p>
             </Card>
             
-            <Card className="p-8 bg-card/50 backdrop-blur-sm border-accent/20 hover:border-accent/50 transition-all">
+            <Card className="p-6 md:p-8 bg-card/50 backdrop-blur-sm border-accent/20 hover:border-accent/50 transition-all sm:col-span-2 lg:col-span-1">
               <Heart className="h-12 w-12 text-orange mb-4" />
               <h3 className="text-2xl font-bold mb-4 text-orange">Valores</h3>
               <ul className="text-muted-foreground leading-relaxed space-y-2">
