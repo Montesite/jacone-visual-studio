@@ -1,20 +1,14 @@
 import { Button } from "@/components/ui/button";
 import { MessageCircle } from "lucide-react";
 import heroLogo from "@/assets/hero-logo.png";
-
 const Hero = () => {
-  return (
-    <section id="inicio" className="min-h-screen flex items-center justify-center relative overflow-hidden pt-20">
+  return <section id="inicio" className="min-h-screen flex items-center justify-center relative overflow-hidden pt-20">
       <div className="absolute inset-0 bg-gradient-multi opacity-10"></div>
       
       <div className="container mx-auto px-4 relative z-10">
         <div className="max-w-4xl mx-auto text-center">
           <div className="mb-8 animate-fade-in">
-            <img 
-              src={heroLogo} 
-              alt="Logo Gráfica Jaconé" 
-              className="h-48 md:h-64 w-auto mx-auto mb-8"
-            />
+            <img src={heroLogo} alt="Logo Gráfica Jaconé" className="h-48 md:h-64 w-auto mx-auto mb-8" />
           </div>
           
           <h1 className="text-4xl md:text-6xl lg:text-7xl font-bold mb-6 bg-gradient-multi bg-clip-text text-transparent animate-fade-in">
@@ -30,32 +24,26 @@ const Hero = () => {
           </p>
           
           <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in">
-            <Button
-              size="lg"
-              className="bg-primary/10 text-primary border-2 border-primary/60 hover:bg-primary hover:text-primary-foreground hover:border-primary transition-all"
-              onClick={() => {
-                const element = document.getElementById("contato");
-                element?.scrollIntoView({ behavior: "smooth" });
-              }}
-            >
+            <Button size="lg" className="bg-primary/10 text-primary border-2 border-primary/60 hover:bg-primary hover:text-primary-foreground hover:border-primary transition-all" onClick={() => {
+            const element = document.getElementById("contato");
+            element?.scrollIntoView({
+              behavior: "smooth"
+            });
+          }}>
               Fale conosco
             </Button>
             
-            <Button
-              size="lg"
-              className="bg-cyan/10 text-cyan border-2 border-cyan/60 hover:bg-cyan hover:text-accent-foreground hover:border-cyan transition-all"
-              onClick={() => {
-                const element = document.getElementById("servicos");
-                element?.scrollIntoView({ behavior: "smooth" });
-              }}
-            >
+            <Button size="lg" className="bg-cyan/10 text-cyan border-2 border-cyan/60 hover:bg-cyan hover:text-accent-foreground hover:border-cyan transition-all" onClick={() => {
+            const element = document.getElementById("servicos");
+            element?.scrollIntoView({
+              behavior: "smooth"
+            });
+          }}>
               Nossos serviços
             </Button>
           </div>
         </div>
       </div>
-    </section>
-  );
+    </section>;
 };
-
 export default Hero;
