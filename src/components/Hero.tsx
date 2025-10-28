@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
 import { MessageCircle } from "lucide-react";
+import heroLogo from "@/assets/hero-logo.png";
 
 const Hero = () => {
   return (
@@ -10,7 +11,7 @@ const Hero = () => {
         <div className="max-w-4xl mx-auto text-center">
           <div className="mb-8 animate-fade-in">
             <img 
-              src="/logo.png" 
+              src={heroLogo} 
               alt="Logo Gráfica Jaconé" 
               className="h-48 md:h-64 w-auto mx-auto mb-8"
             />
