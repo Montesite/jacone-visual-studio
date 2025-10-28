@@ -9,7 +9,7 @@ const Hero = () => {
         <div className="max-w-4xl mx-auto text-center">
           <div className="mb-8 animate-fade-in flex justify-center">
             <div className="relative inline-block">
-              <div className="absolute inset-0 bg-white rounded-full -z-10"></div>
+              <div className="absolute inset-4 md:inset-6 lg:inset-8 bg-white rounded-full -z-10"></div>
               <img src={heroLogo} alt="Logo Gráfica Jaconé" className="h-64 md:h-80 lg:h-96 w-auto relative z-10" />
             </div>
           </div>
