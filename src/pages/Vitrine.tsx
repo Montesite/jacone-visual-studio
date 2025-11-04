@@ -31,16 +31,6 @@ const Vitrine = () => {
           title="Demonstração de Vitrine"
         />
       </main>
-      <div className="w-full h-[63px] flex items-center justify-center bg-background border-t border-border">
-        <a
-          href="https://lovable.dev"
-          target="_blank"
-          rel="noopener noreferrer"
-          className="text-sm text-muted-foreground hover:text-primary transition-colors"
-        >
-          Criado com Lovable
-        </a>
-      </div>
     </div>
   );
 };
