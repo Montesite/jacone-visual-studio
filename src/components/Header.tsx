@@ -1,10 +1,13 @@
 import { useState, useEffect } from "react";
 import { Menu, X } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import { Link, useLocation } from "react-router-dom";
 
 const Header = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
+  const location = useLocation();
+  const isVitrineRoute = location.pathname === "/vitrine";
 
   useEffect(() => {
     const handleScroll = () => {
@@ -45,36 +48,53 @@ const Header = () => {
 
           {/* Desktop Navigation */}
           <div className="hidden md:flex items-center gap-6">
-            <button
-              onClick={() => scrollToSection("inicio")}
-              className="text-foreground hover:text-primary transition-colors"
-            >
-              Início
-            </button>
-            <button
-              onClick={() => scrollToSection("sobre")}
-              className="text-foreground hover:text-primary transition-colors"
-            >
-              Sobre
-            </button>
-            <button
-              onClick={() => scrollToSection("historia")}
-              className="text-foreground hover:text-primary transition-colors"
-            >
-              História
-            </button>
-            <button
-              onClick={() => scrollToSection("servicos")}
-              className="text-foreground hover:text-primary transition-colors"
-            >
-              Serviços
-            </button>
-            <button
-              onClick={() => scrollToSection("contato")}
-              className="text-foreground hover:text-primary transition-colors"
-            >
-              Contato
-            </button>
+            {!isVitrineRoute ? (
+              <>
+                <button
+                  onClick={() => scrollToSection("inicio")}
+                  className="text-foreground hover:text-primary transition-colors"
+                >
+                  Início
+                </button>
+                <button
+                  onClick={() => scrollToSection("sobre")}
+                  className="text-foreground hover:text-primary transition-colors"
+                >
+                  Sobre
+                </button>
+                <button
+                  onClick={() => scrollToSection("historia")}
+                  className="text-foreground hover:text-primary transition-colors"
+                >
+                  História
+                </button>
+                <button
+                  onClick={() => scrollToSection("servicos")}
+                  className="text-foreground hover:text-primary transition-colors"
+                >
+                  Serviços
+                </button>
+                <button
+                  onClick={() => scrollToSection("contato")}
+                  className="text-foreground hover:text-primary transition-colors"
+                >
+                  Contato
+                </button>
+                <Link
+                  to="/vitrine"
+                  className="text-foreground hover:text-primary transition-colors"
+                >
+                  Vitrine
+                </Link>
+              </>
+            ) : (
+              <Link
+                to="/"
+                className="text-foreground hover:text-primary transition-colors"
+              >
+                Voltar
+              </Link>
+            )}
           </div>
 
           {/* Mobile Menu Button */}
@@ -91,36 +111,55 @@ const Header = () => {
         {/* Mobile Navigation */}
         {isMobileMenuOpen && (
           <div className="md:hidden mt-4 pb-4 flex flex-col gap-3 border-t border-border pt-4">
-            <button
-              onClick={() => scrollToSection("inicio")}
-              className="text-left text-foreground hover:text-primary transition-colors py-2"
-            >
-              Início
-            </button>
-            <button
-              onClick={() => scrollToSection("sobre")}
-              className="text-left text-foreground hover:text-primary transition-colors py-2"
-            >
-              Sobre
-            </button>
-            <button
-              onClick={() => scrollToSection("historia")}
-              className="text-left text-foreground hover:text-primary transition-colors py-2"
-            >
-              História
-            </button>
-            <button
-              onClick={() => scrollToSection("servicos")}
-              className="text-left text-foreground hover:text-primary transition-colors py-2"
-            >
-              Serviços
-            </button>
-            <button
-              onClick={() => scrollToSection("contato")}
-              className="text-left text-foreground hover:text-primary transition-colors py-2"
-            >
-              Contato
-            </button>
+            {!isVitrineRoute ? (
+              <>
+                <button
+                  onClick={() => scrollToSection("inicio")}
+                  className="text-left text-foreground hover:text-primary transition-colors py-2"
+                >
+                  Início
+                </button>
+                <button
+                  onClick={() => scrollToSection("sobre")}
+                  className="text-left text-foreground hover:text-primary transition-colors py-2"
+                >
+                  Sobre
+                </button>
+                <button
+                  onClick={() => scrollToSection("historia")}
+                  className="text-left text-foreground hover:text-primary transition-colors py-2"
+                >
+                  História
+                </button>
+                <button
+                  onClick={() => scrollToSection("servicos")}
+                  className="text-left text-foreground hover:text-primary transition-colors py-2"
+                >
+                  Serviços
+                </button>
+                <button
+                  onClick={() => scrollToSection("contato")}
+                  className="text-left text-foreground hover:text-primary transition-colors py-2"
+                >
+                  Contato
+                </button>
+                <Link
+                  to="/vitrine"
+                  className="text-left text-foreground hover:text-primary transition-colors py-2"
+                  onClick={() => setIsMobileMenuOpen(false)}
+                >
+                  Vitrine
+                </Link>
+              </>
+            ) : (
+              <Link
+                to="/"
+                className="text-left text-foreground hover:text-primary transition-colors py-2"
+                onClick={() => setIsMobileMenuOpen(false)}
+              >
+                Voltar
+              </Link>
+            )}
           </div>
         )}
       </nav>
