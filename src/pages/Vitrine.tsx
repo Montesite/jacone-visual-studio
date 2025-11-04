@@ -33,9 +33,9 @@ const Vitrine = () => {
   }, []);
 
   return (
-    <div className="min-h-screen bg-background overflow-hidden flex flex-col">
+    <div className="h-screen w-screen bg-background overflow-hidden flex flex-col fixed inset-0">
       <Header />
-      <main className="flex-1 w-full" style={{ marginTop: "80px" }}>
+      <main className="flex-1 w-full overflow-hidden" style={{ marginTop: "80px" }}>
         <iframe
           src="https://v4.egestor.com.br/vitrine/?s=graficajaconefinanceiro"
           style={{
