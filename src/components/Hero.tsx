@@ -1,5 +1,6 @@
 import { Button } from "@/components/ui/button";
-import { MessageCircle } from "lucide-react";
+import { MessageCircle, Store } from "lucide-react";
+import { Link } from "react-router-dom";
 import heroLogo from "@/assets/hero-logo.png";
 import heroBackground from "@/assets/hero-background.jpg";
 const Hero = () => {
@@ -46,6 +47,13 @@ const Hero = () => {
             });
           }}>
               Nossos serviços
+            </Button>
+
+            <Button size="lg" asChild className="bg-accent/10 text-accent border-2 border-accent/60 hover:bg-accent hover:text-accent-foreground hover:border-accent transition-all">
+              <Link to="/vitrine">
+                <Store className="mr-2 h-5 w-5" />
+                Ver Vitrine
+              </Link>
             </Button>
           </div>
         </div>
