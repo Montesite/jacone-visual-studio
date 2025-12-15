@@ -33,7 +33,7 @@ const Vitrine = () => {
   }, []);
 
   return (
-    <div className="h-screen w-screen bg-white overflow-hidden flex flex-col fixed inset-0">
+    <div className="h-screen w-screen bg-background overflow-hidden flex flex-col fixed inset-0">
       <Header />
       <main className="flex-1 w-full overflow-hidden" style={{ marginTop: "80px" }}>
         <iframe
